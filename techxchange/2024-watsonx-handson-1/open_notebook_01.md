@@ -13,7 +13,10 @@
 左側のナビゲージョンから 「URL」を選択し、「名前」と「Notebook URL」に以下の名前を入力します。
 
 名前:<br>
-`techxchange_handson_01_vectordb.ipynb`
+以下の名前をコピーし、ペーストして入力します。
+```
+techxchange_handson_01_vectordb.ipynb
+```
 
 
 Notebook URL:<br>
