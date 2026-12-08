@@ -1,0 +1,721 @@
+{
+  "widgets": [
+    {
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "id": "aeWcrn0DBPvSH-Dj",
+      "title": "Connected Threads",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "mySqlDatabase",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "status.THREADS_CONNECTED",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 0,
+      "id": "uPfR3SZkTlCQk0-T",
+      "title": "Query Latency (Avg)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "mySqlDatabase",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "status.DB_QUERY_LATENCY",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 0,
+      "id": "Fl0FiSBTIzzLy7ir",
+      "title": "Cache Hit Rate",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "percentage.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "mySqlDatabase",
+          "metricPath": [],
+          "formatter": "percentage.detailed",
+          "unit": "percentage",
+          "regex": false,
+          "metric": "status.INNODB_CACHE_HIT_RATE",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 0,
+      "id": "qIsfV1M1ctbICoBn",
+      "title": "Slow Queries",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "SUM",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "mySqlDatabase",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "status.SLOW_QUERIES",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "SUM"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 4,
+      "id": "rGUCWcWtAnAJLP53",
+      "title": "Connected Threads Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.THREADS_CONNECTED",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Threads Connected",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 4,
+      "id": "S5ADx5nmAa3kEIh1",
+      "title": "Query Latency Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.DB_QUERY_LATENCY",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Average Query Latency",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 4,
+      "id": "4Qx-cXkP9weuZbOR",
+      "title": "Cache Hit Rate Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "percentage.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "percentage.detailed",
+              "unit": "percentage",
+              "regex": false,
+              "metric": "status.INNODB_CACHE_HIT_RATE",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "InnoDB Cache Hit Rate",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 4,
+      "id": "wjhgJLMF14DEig_A",
+      "title": "Slow Queries Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.SLOW_QUERIES",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Slow Queries",
+              "crossSeriesAggregation": "SUM"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 17,
+      "id": "ygwYUdp5zpWMg5df",
+      "title": "Query Breakdown",
+      "type": "pie",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "pie",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.COM_SELECT",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "SELECTS",
+              "crossSeriesAggregation": "SUM"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.COM_INSERT",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "INSERTS",
+              "crossSeriesAggregation": "SUM"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.COM_UPDATE",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "UPDATES",
+              "crossSeriesAggregation": "SUM"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.COM_DELETE",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "DELETES",
+              "crossSeriesAggregation": "SUM"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.COM_OTHER",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "OTHER",
+              "crossSeriesAggregation": "SUM"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        }
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 17,
+      "id": "HzJm6FJvFtB9ywuC",
+      "title": "Row Lock Waits",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "status.INNODB_ROW_LOCK_CURRENT_WAITS",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "InnoDB Row Lock Current Waits",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 17,
+      "id": "JBUfhX-XBhT8Ehs4",
+      "title": "Row Lock Time (Avg)",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "millis.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "millis.compact",
+              "unit": "milisecond",
+              "regex": false,
+              "metric": "status.INNODB_ROW_LOCK_TIME_AVG",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "InnoDB Row Lock Time Avg",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 17,
+      "id": "u__VIaBrGeAy-GZA",
+      "title": "Transaction Response Time",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "millis.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "mySqlDatabase",
+              "metricPath": [],
+              "formatter": "millis.compact",
+              "unit": "milisecond",
+              "regex": false,
+              "metric": "status.AVG_TRANSACTION_RESPONSE_TIME",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Average Transaction Response Time",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 12,
+      "x": 0,
+      "y": 32,
+      "id": "1dqVXFNoJHo8swFH",
+      "title": "MySQL Health Overview説明",
+      "type": "markdown",
+      "config": "このダッシュボードでは、MySQLの接続状況、クエリ性能、キャッシュ効率、ロックやトランザクションの状態をまとめて確認します。\n\n### 1. Database Health\nまず、MySQL全体の状態を確認します。\n\n- **Connected Threads**：現在の接続状況を確認\n- **Query Latency (Avg)**：クエリの平均応答時間を確認\n- **Cache Hit Rate**：InnoDB Buffer Poolのキャッシュ効率を確認\n- **Slow Queries**：Slow Queryの発生状況を確認\n\n### 2. Performance Trends\n各指標の時間変化を確認します。\n\n- **Connected Threads Trend**：接続数の推移\n- **Query Latency Trend**：クエリ応答時間の推移\n- **Cache Hit Rate Trend**：キャッシュヒット率の推移\n- **Slow Queries Trend**：Slow Queryの推移\n\n例えば、接続数の増加と同じ時間帯にQuery Latencyが上昇していないか、Cache Hit Rateの低下と性能劣化が同時に発生していないかを確認します。\n\n### 3. Database Investigation\nクエリ、ロック、トランザクションの状態を確認します。\n\n- **Query Breakdown**：SELECT / INSERT / UPDATE / DELETE / OTHERの構成\n- **Row Lock Waits**：InnoDBのRow Lock待ち状況\n- **Row Lock Time (Avg)**：Row Lock取得までの平均待ち時間\n- **Transaction Response Time**：Transactionの平均応答時間\n\n気になる変化が見つかった場合は、関連するMySQLのメトリックや、呼び出し元のApplication / Service / Traceなどとあわせて詳細を確認します。\n\n**Note:** 本サンプルでは、特定のDatabase名に依存しないメトリックを中心に使用しています。取得可能なメトリックや値は、MySQLの構成や監視設定によって異なる場合があります。",
+      "height": 29
+    }
+  ]
+}

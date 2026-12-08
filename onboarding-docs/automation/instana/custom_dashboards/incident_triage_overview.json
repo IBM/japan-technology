@@ -1,0 +1,510 @@
+{
+  "widgets": [
+    {
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "id": "kJNgdMHcVVw9WpNj",
+      "title": "Total Calls",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "calls",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "SUM",
+          "source": "APPLICATION",
+          "includeInternal": false
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 0,
+      "id": "uCa848uFGgAplhWU",
+      "title": "Error Rate",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "percentage.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "errors",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "APPLICATION",
+          "includeInternal": false
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 0,
+      "id": "GTJqNYRUE-z_wzCc",
+      "title": "Application Latency (P95)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "latency.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "latency",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "P95",
+          "source": "APPLICATION",
+          "includeInternal": false
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 0,
+      "id": "UCNGoeXKHKcYYlhM",
+      "title": "Application Latency (P99)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "latency.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "latency",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "P99",
+          "source": "APPLICATION",
+          "includeInternal": false
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 4,
+      "id": "nWessQW8CGN4v_hJ",
+      "title": "Call Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "includeSynthetic": false,
+              "color": "",
+              "metric": "calls",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "呼び出し",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "APPLICATION",
+              "includeInternal": false
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 4,
+      "id": "z2rDUwFmJ9zH9NU2",
+      "title": "Error Rate Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "percentage.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "includeSynthetic": false,
+              "color": "",
+              "metric": "errors",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "エラーのある呼び出し (率)",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "APPLICATION",
+              "includeInternal": false
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 4,
+      "id": "HPN5BLqU1YrgM9j-",
+      "title": "Application Latency Trend (P99)",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "latency.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "includeSynthetic": false,
+              "color": "",
+              "metric": "latency",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "待ち時間",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "P99",
+              "label": "",
+              "source": "APPLICATION",
+              "includeInternal": false
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 4,
+      "id": "Egc2Z4SRan9Xhdpf",
+      "title": "CPU Usage Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "percentage.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "P99",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "host",
+              "metricPath": [],
+              "formatter": "percentage.detailed",
+              "unit": "percentage",
+              "metric": "cpu.used",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "CPU used",
+              "crossSeriesAggregation": "P99"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 17,
+      "id": "Nf83mAwFAdwG6SDj",
+      "title": "Top Services by Error Rate",
+      "type": "topList",
+      "config": {
+        "formatter": "percentage.detailed",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "errors",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "aggregation": "MEAN",
+          "source": "APPLICATION",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "service.name",
+                "groupbyTagEntity": "DESTINATION",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": true,
+              "direction": "DESC"
+            }
+          ],
+          "includeInternal": false
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 17,
+      "id": "5budS81Ktpftyt61",
+      "title": "Slowest Services (P99)",
+      "type": "topList",
+      "config": {
+        "formatter": "latency.detailed",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "latency",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "aggregation": "P99",
+          "source": "APPLICATION",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "service.name",
+                "groupbyTagEntity": "DESTINATION",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": true,
+              "direction": "DESC"
+            }
+          ],
+          "includeInternal": false
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 17,
+      "id": "kSF-zdqLGb-_UbcK",
+      "title": "Top Error Endpoints",
+      "type": "topList",
+      "config": {
+        "formatter": "percentage.detailed",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "errors",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "aggregation": "MEAN",
+          "source": "APPLICATION",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "endpoint.name",
+                "groupbyTagEntity": "DESTINATION",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": true,
+              "direction": "DESC"
+            }
+          ],
+          "includeInternal": false
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 17,
+      "id": "JBXdoCVTXs-2BbnI",
+      "title": "Top Hosts by CPU(P95)",
+      "type": "topList",
+      "config": {
+        "formatter": "percentage.detailed",
+        "metricConfiguration": {
+          "lastValue": false,
+          "aggregation": "P95",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "host",
+          "metricPath": [],
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "tagDefinition": {
+                  "path": [
+                    {
+                      "label": "Host"
+                    },
+                    {
+                      "label": "name"
+                    }
+                  ],
+                  "name": "host.name",
+                  "availability": [],
+                  "type": "STRING"
+                },
+                "groupbyTag": "host.name",
+                "groupbyTagEntity": "NOT_APPLICABLE",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": false,
+              "direction": "DESC"
+            }
+          ],
+          "formatter": "percentage.detailed",
+          "unit": "percentage",
+          "regex": false,
+          "metric": "cpu.used",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "P95"
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 12,
+      "x": 0,
+      "y": 33,
+      "id": "gj8mhTHQVTBpONf_",
+      "title": "Incident Triage Overview説明",
+      "type": "markdown",
+      "config": "このダッシュボードでは、障害発生時の一次切り分けとして、ApplicationとInfrastructureの状況を横断して確認します。\n特に各指標の時間変化を比較し、異常が発生したタイミングと調査対象を絞り込むことを目的としています。\n\n### 1. Incident Signals\nまず、Application全体に異常の兆候がないか確認します。\n\n- **Total Calls**：Application全体の呼び出し数\n- **Error Rate**：エラーとなった呼び出しの割合\n- **Application Latency (P95)**：ApplicationのP95応答時間\n- **Application Latency (P99)**：特に遅い呼び出しを含むP99応答時間\n\n### 2. When / Which Layer?\n各指標の時間変化を比較し、異常が発生したタイミングを確認します。\n\n- **Call Trend**：呼び出し数の推移\n- **Error Rate Trend**：エラー率の推移\n- **Application Latency Trend (P99)**：P99応答時間の推移\n- **CPU Usage Trend**：HostのCPU使用率の推移\n\n複数の指標が同じ時間帯に変化していないか確認します。\n例えば、Error RateやP99 Latencyの上昇と同じ時間帯にCPU Usageも上昇している場合は、ApplicationだけでなくInfrastructure側も確認します。\n\n### 3. Where to Look?\n異常が疑われるService、Endpoint、Hostを確認します。\n\n- **Top Services by Error Rate**：エラー率が高いService\n- **Slowest Services (P99)**：P99応答時間が長いService\n- **Top Error Endpoints**：エラー率が高いEndpoint\n- **Top Hosts by CPU**：CPU使用率が高いHost\n\n調査対象を絞り込んだ後は、InstanaのService、Endpoint、Trace、Hostなどの詳細画面でさらに調査します。\n\n**Note:** Error Rateが高いServiceやEndpointでもCall数が少ない場合があります。Error Rateだけで判断せず、Call数や発生時間帯などもあわせて確認してください。",
+      "height": 30
+    }
+  ]
+}

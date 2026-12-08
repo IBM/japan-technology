@@ -1,0 +1,447 @@
+{
+  "widgets": [
+    {
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "id": "TvzHAwDkRdundwmg",
+      "title": "Requests / s",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "perSecond.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "nginx",
+          "metricPath": [],
+          "formatter": "perSecond.detailed",
+          "unit": "persecond",
+          "regex": false,
+          "metric": "requests",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 0,
+      "id": "Xt5aIDDGFhovx6yG",
+      "title": "Active Connections",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "nginx",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "connections.active",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 0,
+      "id": "L6YT8eSyJYzXGEb9",
+      "title": "Dropped Connections",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.compact",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "SUM",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "nginx",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "connections.dropped",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "SUM"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": true
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 0,
+      "id": "l_XEeOkrOyPP8kio",
+      "title": "Waiting Connections",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "lastValue": false,
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "MEAN",
+          "source": "INFRASTRUCTURE_METRICS",
+          "type": "nginx",
+          "metricPath": [],
+          "formatter": "number.compact",
+          "unit": "number",
+          "regex": false,
+          "metric": "connections.waiting",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "allowedCrossSeriesAggregations": [],
+          "crossSeriesAggregation": "MEAN"
+        },
+        "comparisonIncreaseColor": "redish",
+        "formatterSelected": false
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 4,
+      "id": "9PPUjvyN28VrPSCp",
+      "title": "Requests / s Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "perSecond.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "perSecond.detailed",
+              "unit": "persecond",
+              "regex": false,
+              "metric": "requests",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Requests / s",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 4,
+      "id": "zAXx4C5Bn_PyGvBJ",
+      "title": "Active Connections Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "connections.active",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Active connections",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 4,
+      "id": "ELvBZR5R1u4nymCV",
+      "title": "Dropped Connections Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "SUM",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "connections.dropped",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Dropped connections",
+              "crossSeriesAggregation": "SUM"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 15
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 4,
+      "id": "EvS3tMcSENYueMDP",
+      "title": "Connection State Breakdown",
+      "type": "pie",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "pie",
+          "metrics": [
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "connections.reading",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Reading",
+              "crossSeriesAggregation": "MEAN"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "connections.writing",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Writing",
+              "crossSeriesAggregation": "MEAN"
+            },
+            {
+              "lastValue": false,
+              "color": "",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "INFRASTRUCTURE_METRICS",
+              "type": "nginx",
+              "metricPath": [],
+              "formatter": "number.compact",
+              "unit": "number",
+              "regex": false,
+              "metric": "connections.waiting",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "allowedCrossSeriesAggregations": [],
+              "metricLabel": "Waiting",
+              "crossSeriesAggregation": "MEAN"
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        }
+      },
+      "height": 15
+    },
+    {
+      "width": 12,
+      "x": 0,
+      "y": 19,
+      "id": "C70yDvnGy5SJ6b4O",
+      "title": "Nginx Server Health Overview説明",
+      "type": "markdown",
+      "config": "このダッシュボードでは、Nginxのリクエスト処理状況と接続状態を確認します。\n\n### 1. Nginx Health\nまず、Nginx全体の処理・接続状況を確認します。\n\n- **Requests / s**：1秒あたりのリクエスト数\n- **Active Connections**：アクティブな接続数\n- **Dropped Connections**：ドロップされた接続数\n- **Waiting Connections**：待機状態の接続数\n\n### 2. Performance Trends\n各指標の時間変化を確認します。\n\n- **Requests / s Trend**：リクエスト数の推移\n- **Active Connections Trend**：アクティブ接続数の推移\n- **Dropped Connections Trend**：ドロップされた接続数の推移\n\nリクエストの増加と同じ時間帯にActive ConnectionsやDropped Connectionsが増加していないかなどを確認します。\n\n### 3. Connection State\nNginxが処理している接続の状態を確認します。\n\n- **Reading**：リクエストを読み込んでいる接続\n- **Writing**：レスポンスを送信している接続\n- **Waiting**：次のリクエストを待機している接続\n\n接続状態の構成と時間変化を確認し、Webサーバー側の負荷や接続処理に問題が疑われる場合は、ApplicationやHostなどの詳細情報とあわせて確認します。\n\n**Note:** 取得可能なメトリックや値は、NginxおよびInstanaの監視設定によって異なる場合があります。",
+      "height": 28
+    }
+  ]
+}
