@@ -1,0 +1,494 @@
+{
+  "widgets": [
+    {
+      "width": 3,
+      "x": 0,
+      "y": 0,
+      "id": "F6KGaBwyYnG2XqQl",
+      "title": "Page Loads",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "pageLoads",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "pageLoad",
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "SUM",
+          "source": "WEBSITE",
+          "conversionGoal": ""
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 0,
+      "id": "pDh6aoJGPegh7GYW",
+      "title": "LCP (P75)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "largestContentfulPaintTime",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "pageLoad",
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "P75",
+          "source": "WEBSITE",
+          "conversionGoal": ""
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 0,
+      "id": "Qec-F_HyRKkcgQrV",
+      "title": "INP (P75)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "number.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "interactionNextPaint",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "pageLoad",
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "P75",
+          "source": "WEBSITE",
+          "conversionGoal": ""
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 0,
+      "id": "u2rKvrqzfNAjzW1s",
+      "title": "Application Latency (P95)",
+      "type": "bigNumber",
+      "config": {
+        "formatter": "latency.detailed",
+        "comparisonDecreaseColor": "greenish",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "latency",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "threshold": {
+            "critical": "",
+            "warning": "",
+            "thresholdEnabled": false,
+            "operator": ">="
+          },
+          "aggregation": "P95",
+          "source": "APPLICATION",
+          "includeInternal": false
+        },
+        "comparisonIncreaseColor": "redish"
+      },
+      "height": 4
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 4,
+      "id": "SXc-6MqJBaKjbl39",
+      "title": "LCP Trend (P75)",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "website": "",
+              "color": "",
+              "beaconType": "pageLoad",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "P75",
+              "label": "",
+              "source": "WEBSITE",
+              "metric": "largestContentfulPaintTime",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "ページ・ロード - 最大のコンテンツ描画",
+              "conversionGoal": ""
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 4,
+      "id": "SAvTOez7GcYysH0W",
+      "title": "INP Trend (P75)",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "website": "",
+              "color": "",
+              "beaconType": "pageLoad",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "P75",
+              "label": "",
+              "source": "WEBSITE",
+              "metric": "interactionNextPaint",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "ページ・ロード - 次の描画への双方向処理",
+              "conversionGoal": ""
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 4,
+      "id": "5ob0BFHt5goqlRbo",
+      "title": "Application Latency Trend (P95)",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "latency.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "includeSynthetic": false,
+              "color": "",
+              "metric": "latency",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "待ち時間",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "P95",
+              "label": "",
+              "source": "APPLICATION",
+              "includeInternal": false
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 4,
+      "id": "UmetO9aW5Br-oQQj",
+      "title": "Error Rate Trend",
+      "type": "chart",
+      "config": {
+        "shareMaxAxisDomain": false,
+        "y1": {
+          "formatter": "percentage.detailed",
+          "renderer": "line",
+          "metrics": [
+            {
+              "includeSynthetic": false,
+              "color": "",
+              "metric": "errors",
+              "timeShift": 0,
+              "tagFilterExpression": {
+                "logicalOperator": "AND",
+                "elements": [],
+                "type": "EXPRESSION"
+              },
+              "metricLabel": "エラーのある呼び出し (率)",
+              "compareToTimeShifted": false,
+              "threshold": {
+                "critical": "",
+                "warning": "",
+                "thresholdEnabled": false,
+                "operator": ">="
+              },
+              "aggregation": "MEAN",
+              "label": "",
+              "source": "APPLICATION",
+              "includeInternal": false
+            }
+          ],
+          "formatterSelected": false
+        },
+        "y2": {
+          "formatter": "number.detailed",
+          "renderer": "line",
+          "metrics": []
+        },
+        "type": "TIME_SERIES"
+      },
+      "height": 13
+    },
+    {
+      "width": 3,
+      "x": 0,
+      "y": 17,
+      "id": "-aPR0m5HJNutHtLE",
+      "title": "Slowest Pages (P95)",
+      "type": "topList",
+      "config": {
+        "formatter": "number.detailed",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "beaconDuration",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "pageLoad",
+          "aggregation": "P95",
+          "source": "WEBSITE",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "beacon.page.name",
+                "groupbyTagEntity": "NOT_APPLICABLE",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": false,
+              "direction": "DESC"
+            }
+          ],
+          "conversionGoal": ""
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 3,
+      "y": 17,
+      "id": "sqJGCnXu5_ATRlvo",
+      "title": "Slowest HTTP Requests (P95)",
+      "type": "topList",
+      "config": {
+        "formatter": "number.detailed",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "responseTime",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "httpRequest",
+          "aggregation": "P95",
+          "source": "WEBSITE",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "beacon.http.url",
+                "groupbyTagEntity": "NOT_APPLICABLE",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": false,
+              "direction": "DESC"
+            }
+          ],
+          "conversionGoal": ""
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 6,
+      "y": 17,
+      "id": "unyToWEaXffyL-fO",
+      "title": "Top JS Errors",
+      "type": "topList",
+      "config": {
+        "formatter": "number.detailed",
+        "metricConfiguration": {
+          "website": "",
+          "metric": "beaconCount",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "beaconType": "error",
+          "aggregation": "SUM",
+          "source": "WEBSITE",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "beacon.error.message",
+                "groupbyTagEntity": "NOT_APPLICABLE",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": false,
+              "direction": "DESC"
+            }
+          ],
+          "conversionGoal": ""
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 3,
+      "x": 9,
+      "y": 17,
+      "id": "xuXLOZdTieTq1hnT",
+      "title": "Slowest Backend Services (P95)",
+      "type": "topList",
+      "config": {
+        "formatter": "latency.detailed",
+        "metricConfiguration": {
+          "includeSynthetic": false,
+          "metric": "latency",
+          "timeShift": 0,
+          "tagFilterExpression": {
+            "logicalOperator": "AND",
+            "elements": [],
+            "type": "EXPRESSION"
+          },
+          "aggregation": "P95",
+          "source": "APPLICATION",
+          "grouping": [
+            {
+              "maxResults": 5,
+              "by": {
+                "groupbyTag": "service.name",
+                "groupbyTagEntity": "DESTINATION",
+                "groupbyTagSecondLevelKey": ""
+              },
+              "includeOthers": false,
+              "direction": "DESC"
+            }
+          ],
+          "includeInternal": false
+        }
+      },
+      "height": 16
+    },
+    {
+      "width": 12,
+      "x": 0,
+      "y": 33,
+      "id": "_kYIrjnAR4wwaMkl",
+      "title": "End User Experience Overview説明",
+      "type": "markdown",
+      "config": "### 1. 上段：User Experience\nまず、ユーザー体験全体に問題がないか確認します。\n\n- **Page Loads**：ページの読み込み回数\n- **LCP (P75)**：主要コンテンツが表示されるまでの時間\n- **INP (P75)**：ユーザー操作に対する応答性\n- **Application Latency (P95)**：バックエンドApplicationのP95応答時間\n\n### 2. 中段：Trends\n気になる指標があった場合は、時間変化を確認します。\n\n- **LCP Trend (P75)**：コンテンツ表示時間の推移\n- **INP Trend (P75)**：ユーザー操作への応答性の推移\n- **Application Latency Trend (P95)**：バックエンド応答時間の推移\n- **Error Rate Trend**：Applicationのエラー率の推移\n\nWebとApplicationの指標が同じ時間帯に悪化していないか確認します。\n\n### 3. 下段：Where to Look?\n問題が疑われるPage、HTTP Request、JavaScript Error、Backend Serviceを確認します。\n\n- **Slowest Pages (P95)**：読み込みが遅いページ\n- **Slowest HTTP Requests (P95)**：応答が遅いHTTPリクエスト\n- **Top JS Errors**：発生回数の多いJavaScriptエラー\n- **Slowest Backend Services (P95)**：応答が遅いバックエンドService\n\n問題の候補が見つかった場合は、Instanaの各詳細画面からさらに調査します。",
+      "height": 29
+    }
+  ]
+}
