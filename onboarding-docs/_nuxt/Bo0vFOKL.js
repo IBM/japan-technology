@@ -1,0 +1,1 @@
+import{Ct as e,Et as t,t as n,tt as r}from"#entry";var i={},a={class:`px-1.5 py-0.5 text-sm font-mono font-normal rounded-md inline-block border border-muted bg-muted text-cool-gray-1000 dark:text-cool-gray-100`};function o(n,i){return e(),r(`code`,a,[t(n.$slots,`default`)])}var s=Object.assign(n(i,[[`render`,o]]),{__name:`ProseCode`});export{s as default};
