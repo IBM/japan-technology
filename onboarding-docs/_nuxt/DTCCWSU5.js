@@ -1,1 +1,0 @@
-import{c as o}from"./Ku8ORA-6.js";import{r as e,c as i}from"./C4mhYQBV.js";const[n]=o("ConfigProvider");function s(r){const t=n({dir:e("ltr")});return i(()=>r?.value||t.dir?.value||"ltr")}export{n as i,s as u};
