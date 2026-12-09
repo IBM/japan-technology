@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Z as e,an as t,in as n,st as r,un as i}from"#entry";function a(e){let n=r(),a=n?.type.emits,o={};return a?.length||console.warn(`No emitted event found. Please check component: ${n?.type.__name}`),a?.forEach(n=>{o[i(t(n))]=(...t)=>e(n,...t)}),o}function o(t,r,i){let o=Array.isArray(r)?r:void 0,s=o?i:r,c=s?a(s):{};return e(()=>{let e=n(t),r={...c};if(o)for(let t of o){let n=e[t];n!==void 0&&(r[t]=n)}else for(let t in e){let n=e[t];n!==void 0&&(r[t]=n)}return r})}export{a as n,o as t};
