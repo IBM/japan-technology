@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .mono{font-family:Menlo,Consolas,monospace;font-size:14px}
+      .ttl{font-size:16px;font-weight:700;fill:#fff}
+      .sub{font-size:12px;fill:#fff}
+      .lbl{font-size:13px;fill:#333}
+    </style>
+  </defs>
+  <rect width="1000" height="540" fill="#ffffff"/>
+
+  <!-- shoe_orders -->
+  <rect x="20" y="40" width="320" height="190" rx="10" fill="#eef4ff" stroke="#2f6fd6" stroke-width="2"/>
+  <rect x="20" y="40" width="320" height="44" rx="10" fill="#2f6fd6"/>
+  <rect x="20" y="70" width="320" height="14" fill="#2f6fd6"/>
+  <text x="36" y="62" class="ttl">shoe_orders</text>
+  <text x="36" y="78" class="sub">Bronze・注文（誰が・どの商品を）</text>
+  <text x="36" y="115" class="mono" fill="#1d4f9c">order_id    : 8113</text>
+  <rect x="30" y="128" width="300" height="26" rx="5" fill="#ffe08a"/>
+  <text x="36" y="146" class="mono" fill="#000" font-weight="700">product_id  : 3e4e7cc6…</text>
+  <text x="36" y="177" class="mono" fill="#1d4f9c">customer_id : 4ef2f7c6…</text>
+  <text x="36" y="210" class="lbl">※ 商品名・価格はここには無い</text>
+
+  <!-- shoes -->
+  <rect x="20" y="300" width="320" height="220" rx="10" fill="#fff4ea" stroke="#e07b22" stroke-width="2"/>
+  <rect x="20" y="300" width="320" height="44" rx="10" fill="#e07b22"/>
+  <rect x="20" y="330" width="320" height="14" fill="#e07b22"/>
+  <text x="36" y="322" class="ttl">shoes</text>
+  <text x="36" y="338" class="sub">Bronze・商品マスタ</text>
+  <rect x="30" y="358" width="300" height="26" rx="5" fill="#ffe08a"/>
+  <text x="36" y="376" class="mono" fill="#000" font-weight="700">id          : 3e4e7cc6…</text>
+  <text x="36" y="407" class="mono" fill="#a3510f">name        : Perf Impreza 521</text>
+  <text x="36" y="434" class="mono" fill="#a3510f">brand       : Macejkovic…</text>
+  <text x="36" y="461" class="mono" fill="#a3510f">sale_price  : 13995</text>
+  <text x="36" y="488" class="mono" fill="#a3510f">rating      : 4.6</text>
+
+  <!-- key link -->
+  <path d="M335,141 C 365,141 365,371 335,371" fill="none" stroke="#c99a00" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="352" y="262" class="lbl" fill="#8a6a00" font-weight="700">同じ値</text>
+  <text x="352" y="278" class="lbl" fill="#8a6a00" font-weight="700">で紐付け</text>
+
+  <!-- Flink -->
+  <rect x="425" y="215" width="190" height="110" rx="10" fill="#f3f0ff" stroke="#6b4fd6" stroke-width="2"/>
+  <text x="520" y="245" text-anchor="middle" font-size="16" font-weight="700" fill="#4a32a8">Flink SQL</text>
+  <text x="520" y="266" text-anchor="middle" font-size="13" fill="#4a32a8">Temporal Join</text>
+  <text x="520" y="292" text-anchor="middle" class="mono" font-size="12" fill="#333">o.product_id</text>
+  <text x="520" y="310" text-anchor="middle" class="mono" font-size="12" fill="#333">= s.id</text>
+  <line x1="340" y1="135" x2="425" y2="245" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="340" y1="410" x2="425" y2="300" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="615" y1="270" x2="655" y2="270" stroke="#555" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- enriched -->
+  <rect x="660" y="95" width="320" height="350" rx="10" fill="#effaf2" stroke="#2e9e55" stroke-width="2"/>
+  <rect x="660" y="95" width="320" height="44" rx="10" fill="#2e9e55"/>
+  <rect x="660" y="125" width="320" height="14" fill="#2e9e55"/>
+  <text x="676" y="117" class="ttl">enriched_shoe_order</text>
+  <text x="676" y="133" class="sub">Silver・エンリッチ済み</text>
+  <text x="676" y="170" class="mono" fill="#1d4f9c">order_id    : 8113</text>
+  <text x="676" y="197" class="mono" fill="#1d4f9c">product_id  : 3e4e7cc6…</text>
+  <text x="676" y="224" class="mono" fill="#1d4f9c">customer_id : 4ef2f7c6…</text>
+  <line x1="676" y1="238" x2="964" y2="238" stroke="#9cc9ab" stroke-dasharray="4 3"/>
+  <text x="676" y="262" class="mono" fill="#a3510f" font-weight="700">name        : Perf Impreza 521</text>
+  <text x="676" y="289" class="mono" fill="#a3510f" font-weight="700">brand       : Macejkovic…</text>
+  <text x="676" y="316" class="mono" fill="#a3510f" font-weight="700">sale_price  : 13995</text>
+  <text x="676" y="343" class="mono" fill="#a3510f" font-weight="700">rating      : 4.6</text>
+  <rect x="676" y="365" width="12" height="12" fill="#1d4f9c"/><text x="694" y="376" class="lbl">青＝shoe_orders から</text>
+  <rect x="676" y="388" width="12" height="12" fill="#a3510f"/><text x="694" y="399" class="lbl">オレンジ＝shoes から付与（エンリッチ）</text>
+  <text x="676" y="428" class="lbl">※ order_id はメッセージの Key 側に入ります</text>
+
+  <text x="500" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#222">注文（shoe_orders）に商品情報（shoes）を紐付けて、Silver を作る</text>
+</svg>

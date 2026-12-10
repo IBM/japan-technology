@@ -20,7 +20,7 @@
 - Web ブラウザ（**Google Chrome 推奨**）
 - 事務局から招待メールが届いたメールアドレス
 
-> ⚠️ **招待の有効期限は送信から 7 日間** です。メールが届いたら、早めにアカウント作成まで済ませておいてください。
+> ⚠️ **招待メールには有効期限があります。** 期限が切れた場合は招待メールを再送しますので、最新のメールからアカウントを作成してください。メールが届いたら、早めにアカウント作成まで済ませておいてください。
 > ⚠️ 社内ネットワークやプロキシの制限で Confluent Cloud（`confluent.cloud`）にアクセスできない場合があります。**当日使う PC・ネットワークで** ログイン確認をしておくと安心です。
 
 ---
@@ -36,7 +36,7 @@
 2. 【Accept invitation】を選択
    - ボタンが表示されない場合は、メール下部の【Click here】から開けます
 
-   ![](images/00-login-01.png)
+   ![](images/step0-login-01.png)
 
 ### 0-2. アカウントを作成する
 
@@ -44,7 +44,7 @@
    - メールアドレスは、招待されたものが自動で入っています
 2. 【SUBMIT】を選択
 
-   ![](images/00-login-02.png)
+   ![](images/step0-login-02.png)
 
 > 💡 すでに Confluent Cloud のアカウントを持っている場合は、既存アカウントでログインすると TXC Organization が追加されます。
 > ログイン後、別の Organization が表示されている場合は、[0-5](#0-5-organization-を-txc-に切り替える既存アカウントの方のみ) の手順で **TXC** に切り替えてください。
@@ -56,7 +56,7 @@
 1. ログイン画面で、招待されたメールアドレスを入力して【Next】
 2. 0-2 で設定したパスワードを入力してログイン
 
-   ![](images/00-login-03.png)
+   ![](images/step0-login-03.png)
 
 > 🔐 パスワードを忘れた場合は、【Forgot password】から再設定してください。
 
@@ -64,7 +64,7 @@
 
 初回ログイン時のみ、「Welcome to Confluent Cloud!」のアンケートが表示されます。
 
-![](images/00-login-04.png)
+![](images/step0-login-04.png)
 
 各項目に回答して【Continue】を選択します（回答内容はハンズオンに影響しません）。
 
@@ -76,7 +76,7 @@
 | Do you have data ready to connect to Confluent Cloud? | No |
 | Do you have an existing Kafka workload to migrate to Confluent Cloud? | No |
 
-![](images/00-login-05.png)
+![](images/step0-login-05.png)
 
 ✅ チェック: 「Welcome to Confluent Cloud, ＜名前＞」の Home 画面が表示される
 
@@ -87,15 +87,15 @@
 
 1. 画面右上のメニューを開き、【Switch org】を選択
 
-   ![](images/00-login-07.png)
+   ![](images/step0-login-06.png)
 
 2. 「Organizations」の一覧から **TXC** を選択
 
-   ![](images/00-login-08.png)
+   ![](images/step0-login-07.png)
 
 3. **TXC** の横に「Current」と表示されていることを確認
 
-   ![](images/00-login-09.png)
+   ![](images/step0-login-08.png)
 
 ✅ チェック: Organization が **TXC**（Current）になっている
 
@@ -107,7 +107,7 @@ Home 画面が表示されたら、事前準備は完了です。**そのまま�
 
 ログアウトするには、画面右上のメニューを開き【Log out】を選択します。
 
-![](images/00-login-06.png)
+![](images/step0-login-09.png)
 
 > ⚠️ **Environment や Cluster などのリソースは、事前に作成しないでください。**
 > Kafka Cluster の作成などは、当日ハンズオンの中で講師と一緒に行います。
