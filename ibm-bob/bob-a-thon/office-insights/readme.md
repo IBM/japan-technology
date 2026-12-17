@@ -1,7 +1,7 @@
 # Microsoft Office文書 (Excel, Word, PowerPoint) の読み書き
 
-Author: Akira Onishi (IBM AI Lab Japan)
-最終更新日: 2026/12/17
+* Author: Akira Onishi (IBM AI Lab Japan)
+* 最終更新日: 2026/12/17
 
 このハンズオンでは、Bob の `office-insights` スキル（`office_read` / `office_edit`）を使って、Excel（`.xlsx`）・Word（`.docx`）・PowerPoint（`.pptx`）を「読み取り → 新規作成 → 編集」する一連の業務フローを体験します。プログラムコードを書く必要はなく、Bob に日本語でプロンプトを入力して進めます。
 
